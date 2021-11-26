@@ -1,5 +1,31 @@
 # Measuring development practice
 
+## Welcome
+Thanks for stopping by!
+
+We are trying to build a set of tooling to help understand our development practice.
+
+We have done a bunch of work on this subject and there is work spread about and some decisions to be made to really get going.
+
+This repo aims to be the one place (see [ADR 0002](https://github.com/dxw/measuring-development-practice/blob/main/doc/architecture/decisions/0002-use-github-collaboration-tools.md)) for us to collaborate on this work and pull all the great work we have already done into one place.
+
+Below is everying I could find and having reviewed it, it feels like we are in a good place to make the following decisions:
+
+- we will use GitHb actions 
+- we will use Ruby as our scrtipting langauge
+
+Also below is a very rough high level view of how this could come together as a set of actions that are really simple to add to a project.
+
+Whilst this repo is a good way to keep async communciations in one place, there is still room for more synchronous communication when needed:
+
+### Slack
+https://dxw.slack.com/archives/C02FF56AFFV
+
+### In person
+🧑‍🤝‍🧑 
+
+Is you do work away, let's commit to keep this repo up-to-date in some way to keep hold of the great good work!
+
 ## Aims
 - Measure and monitor interval between production deploys
 - Measure and monitor how long code takes between first local commit to being live on production
@@ -20,9 +46,6 @@ https://github.com/dxw/production-lead-time
 https://github.com/dxw/detect-a-deployment-hackday
 
 https://github.com/dxw/measure-pr-stats
-
-## The Slack channel
-https://dxw.slack.com/archives/C02FF56AFFV
 
 ## Tooling we can use
 
