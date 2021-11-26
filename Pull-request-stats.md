@@ -10,7 +10,7 @@ We have:
 - added the action to this repo so we can see it working
 
 - Visit: https://github.com/dxw/measuring-development-practice/actions and tirgger the action
-- open the actions and look for the `hello world action step`
+- open the actions and look for the `Get pull request statistics` step
 - inside there you should see:
 
 ```
