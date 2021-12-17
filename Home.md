@@ -24,7 +24,10 @@ https://dxw.slack.com/archives/C02FF56AFFV
 ### In person
 🧑‍🤝‍🧑 
 
-Is you do work away, let's commit to keep this repo up-to-date in some way to keep hold of the great good work!
+Is you do work on this, let's commit to keep this repo up-to-date in some way to keep hold of the great good work!
+
+## What to pick up?
+Anything! Check the issues for things are nose the code.
 
 ## Aims
 - Measure and monitor interval between production deploys
