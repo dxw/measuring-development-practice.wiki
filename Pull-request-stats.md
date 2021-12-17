@@ -6,26 +6,21 @@ We have:
 
 - brought in the code and slightly modified the names
 - created a GitHub action that wraps the function
-- it is currently hardwired to the Playbook as we need PRs
+- modified the script to take a path
 - added the action to this repo so we can see it working
+- the aciton passes the Github repo as the `repository` so the action works anywhere.
+- the action must be preceeded by the `github/checkout@v2` action!
 
 - Visit: https://github.com/dxw/measuring-development-practice/actions and tirgger the action
 - open the actions and look for the `Get pull request statistics` step
-- inside there you should see:
+- inside there you should something like see (depends how many PRs are open on this repo!):
 
 ```
-Cloning into 'tmp/repos/dxw/playbook'...
-0,0,0
-0,0,0
-3,3,1
-4,4,1
-0,0,0
-0,0,0
-0,0,0
-11,5,2
-0,0,0
+0,0,1
 ```
 
-These are the stats for the playbook repo, at this time 9 PRs. We think the numbers are:
+We think the numbers are:
 
-files changed, insertions, deletions
+total_changes, changes_per_commit, number_of_commits
+
+Which doesn't make alot of sense as we often see 0?
