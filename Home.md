@@ -36,6 +36,14 @@ Anything! Check the issues for things are nose the code.
   - Total changes
   - Changes per commit
 
+### Measure and monitor interval between production deploys
+A simple focused task to work on:
+- A recurring Github action that poles a project end point (RODA example: https://www.report-official-development-assistance.service.gov.uk/health_check)
+- A way to have multiple repos and tokens to access then
+- Checks the Git SHA and compares it to last time? (How do we know a deployment happened?)
+- If there has been a deployment i.e the SHA has changed record the time
+- recording is done int Influx: https://eu-central-1-1.aws.cloud2.influxdata.com/orgs/77d62f8bea229a02
+
 ## Dependencies
 - Projects we want to measure need to expose an endpoint with the current SHA on production
 
