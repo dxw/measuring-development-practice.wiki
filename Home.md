@@ -38,11 +38,11 @@ Anything! Check the issues for things are nose the code.
 
 ### Measure and monitor interval between production deploys
 A simple focused task to work on:
-- A recurring Github action that poles a project end point (RODA example: https://www.report-official-development-assistance.service.gov.uk/health_check)
+- A recurring Github action that polls a project end point (RODA example: https://www.report-official-development-assistance.service.gov.uk/health_check)
 - A way to have multiple repos and tokens to access then
 - Checks the Git SHA and compares it to last time? (How do we know a deployment happened?)
 - If there has been a deployment i.e the SHA has changed record the time
-- recording is done int Influx: https://eu-central-1-1.aws.cloud2.influxdata.com/orgs/77d62f8bea229a02
+- recording is done into Influx: https://eu-central-1-1.aws.cloud2.influxdata.com/orgs/77d62f8bea229a02
 
 ## Dependencies
 - Projects we want to measure need to expose an endpoint with the current SHA on production
@@ -60,14 +60,14 @@ https://github.com/dxw/measure-pr-stats
 
 ## Tooling we can use
 
-- Oktokit Ruby or JS (it has a Gundam Octocat :heart:)
+- Octokit Ruby or JS (it has a Gundam Octocat :heart:)
   - https://github.com/octokit/octokit.rb
   - https://github.com/octokit/octokit.js
 
 ## Questions
-- if we build a GitHUb action are we limiting where we can use this, CAEW for example does not use GA?
-- if we use a GA javascript runs natively so is fast, but a large number of devs gravitate to Ruby which would have to run in a container - there is a decision here about the langauge
-- can we stil use GA as Github knows when we pushed to the branch that triggers a deploy and then when that bulid completes?
+- if we build a GitHub action are we limiting where we can use this, CAEW for example does not use GA?
+- if we use a GA javascript runs natively so is fast, but a large number of devs gravitate to Ruby which would have to run in a container - there is a decision here about the language
+- can we still use GA as Github knows when we pushed to the branch that triggers a deploy and then when that build completes?
 - How far did we get?
 - Based on the existing spiky work, are there ways we want to proceed and maybe ways we don’t want to choose?
 - One repo or several?
@@ -109,7 +109,7 @@ jobs:
         uses: dxw-actions/after-deploy@v1 
 ```
 
-Our three goals here are then loosly contained in acitons:
+Our three goals here are then loosely contained in actions:
 
 ### pr stats
 - collects stats on the PR, see https://github.com/dxw/measure-pr-stats/blob/main/get-pr-commits.rb
