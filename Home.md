@@ -9,14 +9,14 @@ We have done a bunch of work on this subject and there is work spread about and 
 
 This repo aims to be the one place (see [ADR 0002](https://github.com/dxw/measuring-development-practice/blob/main/doc/architecture/decisions/0002-use-github-collaboration-tools.md)) for us to collaborate on this work and pull all the great work we have already done into one place.
 
-Below is everying I could find and having reviewed it, it feels like we are in a good place to make the following decisions:
+Below is everything I could find and having reviewed it, it feels like we are in a good place to make the following decisions:
 
 - we will use GitHb actions 
-- we will use Ruby as our scrtipting langauge
+- we will use Ruby as our scripting language
 
 Also below is a very rough high level view of how this could come together as a set of actions that are really simple to add to a project.
 
-Whilst this repo is a good way to keep async communciations in one place, there is still room for more synchronous communication when needed:
+Whilst this repo is a good way to keep async communications in one place, there is still room for more synchronous communication when needed:
 
 ### Slack
 https://dxw.slack.com/archives/C02FF56AFFV
@@ -27,20 +27,23 @@ https://dxw.slack.com/archives/C02FF56AFFV
 Is you do work on this, let's commit to keep this repo up-to-date in some way to keep hold of the great good work!
 
 ## What to pick up?
-Anything! Check the issues for things are nose the code.
+Anything! Check the issues for things and have a look through the code.
 
 ## Aims
 - Measure and monitor interval between production deploys
 - Measure and monitor how long code takes between first local commit to being live on production
 - Measure and monitor some metrics about pull requests
-  - Total changes
-  - Changes per commit
+  - Total changes per PR
+  - Number of commits per PR
+  - Average changes per commit within a PR
+  - Number of reviews for a PR
+  - Number of comments for a PR
 
 ### Measure and monitor interval between production deploys
 A simple focused task to work on:
 - A recurring Github action that polls a project end point (RODA example: https://www.report-official-development-assistance.service.gov.uk/health_check)
 - A way to have multiple repos and tokens to access then
-- Checks the Git SHA and compares it to last time? (How do we know a deployment happened?)
+- Checks the Git SHA and compares it to last recorded SHA
 - If there has been a deployment i.e the SHA has changed record the time
 - recording is done into Influx: https://eu-central-1-1.aws.cloud2.influxdata.com/orgs/77d62f8bea229a02
 
