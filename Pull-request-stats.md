@@ -1,3 +1,5 @@
+NOTE: this code has not been updated.
+
 This is the first of the three GitHub actions and is based off this work:
 
 https://github.com/dxw/measure-pr-stats
