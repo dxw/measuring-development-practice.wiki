@@ -55,7 +55,7 @@ Recording is done into InfluxDB: https://eu-central-1-1.aws.cloud2.influxdata.co
 
 ### Measure and monitor some metrics about pull requests
 
-See [Analysing the latest release](https://github.com/dxw/measuring-development-practice/wiki/Analysing-the-latest-release) for details.
+See [Analysing a release](https://github.com/dxw/measuring-development-practice/wiki/Analysing-a-release) for details.
 
 ## Dependencies
 
