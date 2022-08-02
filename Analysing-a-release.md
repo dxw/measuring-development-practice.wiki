@@ -13,3 +13,5 @@ Each data point is tagged with the project, the environment, the pull request nu
 Each data point needs a timestamp, otherwise Influx will use the time of importing the data, which is not what we want.
 
 For the timestamp `_time` we are using the time the deployment has finished (as tracked by GitHub Actions workflows for the historical script, and as reported by the health check endpoint for the latest release script).
+
+**Note**: the timestamp is input as `time` when we're storing the data, but referred to as `_time` within InfluxDB / Flux queries.
